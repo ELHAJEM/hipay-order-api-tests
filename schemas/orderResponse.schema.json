@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": ["transactionId", "status", "amount", "currency"],
+  "properties": {
+    "transactionId": {
+      "type": "string",
+      "description": "Identifiant unique de la transaction"
+    },
+    "status": {
+      "type": "string",
+      "description": "Statut métier de la transaction"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Montant de la transaction"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Devise de la transaction"
+    }
+  },
+  "additionalProperties": true
+}
